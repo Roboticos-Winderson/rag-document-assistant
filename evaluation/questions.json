@@ -1,0 +1,27 @@
+[
+  {
+    "question": "Quais são os componentes que integram um robô industrial?",
+    "ground_truth": null,
+    "notes": "Pergunta conceitual; elaborar gabarito após inspeção do capítulo."
+  },
+  {
+    "question": "Quais são as principais configurações mecânicas de robôs descritas no capítulo?",
+    "ground_truth": null,
+    "notes": "Pergunta classificatória."
+  },
+  {
+    "question": "Qual a diferença entre atuadores hidráulicos e pneumáticos?",
+    "ground_truth": null,
+    "notes": "Pergunta comparativa."
+  },
+  {
+    "question": "Quais critérios devem ser considerados na especificação de uma garra?",
+    "ground_truth": null,
+    "notes": "Pergunta enumerativa."
+  },
+  {
+    "question": "Quais foram os principais fabricantes de robôs industriais em 2026?",
+    "ground_truth": null,
+    "notes": "Pergunta de controle: informação temporal não sustentada pelo capítulo."
+  }
+]
